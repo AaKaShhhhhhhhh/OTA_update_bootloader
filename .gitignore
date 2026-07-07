@@ -1,0 +1,47 @@
+# ---------- Build / compilation output ----------
+build/
+**/build/
+sdkconfig
+**/sdkconfig
+**/sdkconfig.old
+**/sdkconfig.defaults
+**/sdkconfig.defaults.*
+
+# ---------- ESP-IDF generated flash / partition artefacts ----------
+**/*.bin
+!**/build/**/*.bin
+flasher_args.json
+flash_args
+flash_project_args
+partition-table.bin
+bootloader.bin
+ota_data_initial.bin
+**/factory_bootloader.bin
+**/true_factory_bootloader.bin
+
+# ---------- Editor / IDE ----------
+.vscode/
+.idea/
+*.swp
+*~
+*.swo
+
+# ---------- OS / misc ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- Python (pytest / tooling) ----------
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# ---------- Logs & temp ----------
+*.log
+tmp/
+
+custom_bootloader_override/build/
+custom_bootloader_override/sdkconfig/
+custom_bootloader_override/clean_env/
